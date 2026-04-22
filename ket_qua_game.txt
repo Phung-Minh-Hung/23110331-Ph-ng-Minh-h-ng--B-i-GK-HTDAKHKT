@@ -1,0 +1,6 @@
+--- TỔNG KẾT TỈ SỐ TRẬN ĐẤU ---
+Tổng số hiệp đã chơi: 5
+Số trận thắng: 0
+Số trận thua: 3
+Số trận hòa: 2
+==============================
